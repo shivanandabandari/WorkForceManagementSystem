@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\employee\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\employee\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\rejectedlogfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\rejectedlogfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\grademaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\grademaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\migrations\\20260509151757_intialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\migrations\\20260509151757_intialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\viewmodels\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\viewmodels\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\department\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\department\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\viewmodels\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\viewmodels\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\viewmodels\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\viewmodels\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\usermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\usermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\yayaswan\\source\\repos\\.netcore17thmarpun\\employeemanagementsystem\\employeemanagementsystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1CB7D3-E6FB-4F24-A789-2A38296A7203}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RejectedLogFile.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\RejectedLogFile.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\RejectedLogFile.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\RejectedLogFile.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\RejectedLogFile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:49:35.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:43:34.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GradeMaster.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\GradeMaster.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\GradeMaster.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\GradeMaster.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\GradeMaster.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:10:15.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\PaginatedList.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\PaginatedList.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\PaginatedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:43:08.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Repositories\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Repositories\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:54:32.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:36:57.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260509151757_IntialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20260509151757_IntialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Migrations\\20260509151757_IntialCreate.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20260509151757_IntialCreate.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Migrations\\20260509151757_IntialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:17:58.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T15:13:59.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:25:48.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:25:34.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Department\\Add.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Department\\Add.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Department\\Add.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Department\\Add.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:22:03.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:20:08.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\Login.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\ViewModels\\Login.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\Login.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\ViewModels\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:17:25.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\Register.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\ViewModels\\Register.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\Register.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\ViewModels\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:16:15.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:15:47.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowI0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:15:12.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAIwOgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:20:26.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Upload.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Upload.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Employee\\Upload.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Upload.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Employee\\Upload.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:13:56.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:13:44.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Add.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Employee\\Add.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Add.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Employee\\Add.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:13:11.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:12:46.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:12:36.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:12:11.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:11:16.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagementSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAuwHsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T11:10:54.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserMaster.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\UserMaster.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\UserMaster.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\UserMaster.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\UserMaster.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:09:53.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:09:26.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAAAJQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T11:59:11.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvxkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T11:57:49.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\EmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\ViewModels\\EmployeeViewModel.cs",
+              "ToolTip": "C:\\Users\\yayaswan\\source\\repos\\.NetCore17thMarPUN\\EmployeeManagementSystem\\EmployeeManagementSystem\\ViewModels\\EmployeeViewModel.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\ViewModels\\EmployeeViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wBwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T11:57:38.41Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
